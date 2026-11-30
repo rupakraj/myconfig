@@ -1,0 +1,43 @@
+# desktop
+sway
+swaylock
+swayidle
+swaybg
+waybar
+swaync
+kanshi
+rofi
+polkit-gnome
+network-manager-applet
+
+# apps
+foot
+alacritty
+nemo
+gnome-calendar
+gnome-online-accounts
+
+# sound, media, brightness
+pipewire
+pipewire-pulse
+wireplumber
+wiremix
+playerctl
+brightnessctl
+
+# screenshots
+grim
+slurp
+swappy
+
+# editors and terminal tools
+neovim
+emacs-wayland
+tmux
+git
+jq
+wl-clipboard
+xclip
+
+# fonts
+ttf-jetbrains-mono-nerd
