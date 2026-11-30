@@ -273,3 +273,6 @@ include /etc/sway/config.d/*
     # set primary display
     bindsym $mod+Shift+p exec ~/.config/sway/set_primary.sh external
     bindsym $mod+Shift+o exec ~/.config/sway/set_primary.sh laptop
+
+# Audio mixer (wiremix) opened from waybar: float it centered
+for_window [app_id="floating-mixer"] floating enable, resize set 900 500, move position center
