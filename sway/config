@@ -269,6 +269,9 @@ include /etc/sway/config.d/*
     # notification daemon
     exec swaync
 
+    # polkit agent for GUI privilege prompts
+    exec /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1
+
 
 # custom key binding
 # ####################
