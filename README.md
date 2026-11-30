@@ -43,3 +43,12 @@ A few things the script can't do for you:
 
 Put the folder here, add a line to `LINKS` in `install.sh`, and add any
 new packages to `packages.txt`.
+
+## Cleanup
+
+`cleanup/` has scripts to strip old desktops off a machine that had them:
+
+- `clean_x11.sh` removes the old X11 / i3 / qtile tools
+- `clean_xfce.sh` removes XFCE but keeps thunar, mousepad and ristretto
+
+Both only touch what's installed, and pacman asks before removing anything.
