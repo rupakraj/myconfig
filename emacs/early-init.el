@@ -30,4 +30,6 @@
 (setq catppuccin-flavor 'frappe)
 (load-theme 'catppuccin t)
 
+(add-to-list 'package-archives '("gnu" . "https://elpa.gnu.org/packages/") t)
+
 ;;; early-init.el ends here

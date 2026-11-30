@@ -10,3 +10,21 @@ build
 output
 
 nvim/lua/sursa-ai-assist.lua
+
+
+# emacs
+*~
+*.eld
+.cache
+auto-save-list
+elpa
+melpa
+tramp
+templates
+emacs/eln-cache
+emacs/url/
+# compiled / generated state (the latter holds absolute paths)
+*.elc
+emacs/.org-id-locations
+# machine-specific paths and titles (dashboard folders, thesis export)
+emacs/projects.el
