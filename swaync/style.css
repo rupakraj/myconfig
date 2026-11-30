@@ -1,0 +1,29 @@
+/* swaync theme: Catppuccin Mocha, matching waybar */
+@import url("/etc/xdg/swaync/style.css");
+
+:root {
+  --cc-bg: rgba(20, 20, 28, 0.92);
+  --noti-border-color: rgba(137, 180, 250, 0.3);
+  --noti-bg: 30, 30, 46;
+  --noti-bg-alpha: 0.95;
+  --noti-bg-darker: rgb(24, 24, 37);
+  --noti-bg-hover: rgb(49, 50, 68);
+  --noti-bg-focus: rgba(69, 71, 90, 0.6);
+  --noti-close-bg: rgb(69, 71, 90);
+  --noti-close-bg-hover: rgb(88, 91, 112);
+  --text-color: rgb(205, 214, 244);
+  --text-color-disabled: rgb(108, 112, 134);
+  --bg-selected: rgb(137, 180, 250);
+  --border-radius: 10px;
+  --font-size-body: 14px;
+  --font-size-summary: 15px;
+}
+
+* {
+  font-family: "JetBrainsMono Nerd Font", sans-serif;
+}
+
+/* critical notifications get a red border */
+.notification-row .notification-background .notification.critical {
+  border: 1px solid rgb(243, 139, 168);
+}
