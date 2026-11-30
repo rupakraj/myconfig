@@ -11,7 +11,7 @@ My dotfiles for an Arch Linux laptop running Sway.
 | `rofi`      | App launcher                             |
 | `alacritty` | Terminal                                 |
 | `tmux`      | Terminal multiplexer                     |
-| `nvim`      | Neovim                                   |
+| `nvim`      | Neovim (not active)                      |
 | `emacs`     | Emacs                                    |
 
 ## New laptop
