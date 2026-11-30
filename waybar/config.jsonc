@@ -109,7 +109,7 @@
     },
     "clock": {
         // "timezone": "America/New_York",
-        "format": "{:%d %B, %a %H:%M}",
+        "format": "{:%H:%M\n%a %d %b}",
         "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
         "format-alt": "{:%Y-%m-%d}"
     },
