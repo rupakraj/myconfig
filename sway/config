@@ -266,6 +266,9 @@ include /etc/sway/config.d/*
         timeout 600 'swaymsg "output * power off"' resume 'swaymsg "output * power on"' \
         before-sleep 'swaylock -f -c 000000'
 
+    # notification daemon
+    exec swaync
+
 
 # custom key binding
 # ####################
@@ -280,6 +283,9 @@ include /etc/sway/config.d/*
     bindsym $mod+s layout stacking
     bindsym $mod+t layout tabbed
     bindsym $mod+x layout toggle split
+
+    # toggle notification center
+    bindsym $mod+n exec swaync-client -t -sw
 
     # set primary display
     bindsym $mod+Shift+p exec ~/.config/sway/set_primary.sh external
