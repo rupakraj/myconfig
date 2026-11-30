@@ -270,6 +270,11 @@ include /etc/sway/config.d/*
     bindsym $mod+Control+l exec swaylock -f -c 000000
     bindsym $mod+space exec swaymsg input type:keyboard xkb_switch_layout next
 
+    # container layouts (defaults $mod+w/$mod+e are used above)
+    bindsym $mod+s layout stacking
+    bindsym $mod+t layout tabbed
+    bindsym $mod+x layout toggle split
+
     # set primary display
     bindsym $mod+Shift+p exec ~/.config/sway/set_primary.sh external
     bindsym $mod+Shift+o exec ~/.config/sway/set_primary.sh laptop
