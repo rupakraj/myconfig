@@ -55,6 +55,7 @@ window#waybar {
 #tray,
 #backlight,
 #custom-power,
+#custom-notification,
 #temperature,
 #idle_inhibitor,
 #language,
@@ -154,6 +155,22 @@ window#waybar {
 #tray > .needs-attention {
     -gtk-icon-effect: highlight;
     background: #f38ba8;
+}
+
+#custom-notification {
+    color: #89b4fa;
+}
+
+#custom-notification.notification,
+#custom-notification.inhibited-notification {
+    color: #f9e2af;
+}
+
+#custom-notification.dnd-none,
+#custom-notification.dnd-notification,
+#custom-notification.dnd-inhibited-none,
+#custom-notification.dnd-inhibited-notification {
+    color: #6c7086;
 }
 
 #custom-power {
