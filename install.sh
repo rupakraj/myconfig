@@ -9,7 +9,7 @@ CONFIG="${XDG_CONFIG_HOME:-$HOME/.config}"
 
 # repo path -> where it goes
 LINKS=(
-    "alacritty/alacritty.toml:$CONFIG/alacritty.toml"
+    "alacritty:$CONFIG/alacritty"
     "emacs:$CONFIG/emacs"
     "kanshi:$CONFIG/kanshi"
     "nvim:$CONFIG/nvim"
