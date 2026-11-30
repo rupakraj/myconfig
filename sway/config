@@ -266,8 +266,8 @@ include /etc/sway/config.d/*
         timeout 600 'swaymsg "output * power off"' resume 'swaymsg "output * power on"' \
         before-sleep 'swaylock -f -c 000000'
 
-    # notification daemon
-    exec swaync
+    # notification daemon (via systemd, so D-Bus activation and sway never start two)
+    exec systemctl --user start swaync
 
     # polkit agent for GUI privilege prompts
     exec /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1
