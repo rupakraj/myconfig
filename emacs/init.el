@@ -142,6 +142,11 @@
 (use-package flycheck
   :init (global-flycheck-mode 1))
 
+;; terminal emulator; :commands autoloads it and tells the byte-compiler
+;; that `vterm' exists
+(use-package vterm
+  :commands vterm)
+
 ;; C-` toggles a single vterm buffer
 (defun my/toggle-vterm ()
   "Toggle a vterm window, keeping only one instance."
