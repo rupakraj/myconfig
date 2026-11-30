@@ -5,19 +5,7 @@ My everyday [Sway](https://swaywm.org) setup: a laptop that docks to an external
 
 ## Setup
 
-```sh
-ln -s /workspace/myconfigs/sway   ~/.config/sway
-ln -s /workspace/myconfigs/waybar ~/.config/waybar
-ln -s /workspace/myconfigs/swaync ~/.config/swaync
-```
-
-Programs it expects:
-
-```
-waybar swaync swayidle swaylock kanshi rofi alacritty foot nemo
-wiremix wireplumber playerctl brightnessctl grim slurp swappy
-network-manager-applet polkit-gnome jq ttf-jetbrains-mono-nerd
-```
+Run `./install.sh` from the repo root (see the [main README](../README.md)).
 
 Reload with `Super+Shift+c` after editing.
 
