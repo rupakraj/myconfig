@@ -1,0 +1,64 @@
+# oh-my-zsh
+export ZSH="$HOME/.oh-my-zsh"
+ZSH_THEME="amuse"
+
+# history
+HISTSIZE=50000
+HISTFILE=~/.zsh_history
+SAVEHIST=$HISTSIZE
+HISTDUP=erase
+setopt appendhistory
+setopt sharehistory
+setopt hist_ignore_space      # start a command with a space to keep it out of history
+setopt hist_ignore_all_dups
+setopt hist_save_no_dups
+setopt hist_ignore_dups
+setopt hist_find_no_dups
+
+# never save these to the history file: trivial commands, throwaway network
+# checks, and anything that looks like it carries a secret
+HISTORY_IGNORE="(ls|ls *|ll|ll *|la|la *|l|cd|cd *|clear|pwd|exit|q|v|history|history *|ping *|sudo ping *|tracepath *|traceroute *|*[Bb]earer *|*API_KEY=*|*TOKEN=*|*PASSWORD=*|*\"token\"*)"
+
+plugins=(
+	sudo
+	dirhistory
+	git
+	zsh-autosuggestions
+)
+
+source $ZSH/oh-my-zsh.sh
+
+export MANPATH="/usr/local/man:$MANPATH"
+export LANG=en_US.UTF-8
+
+# editors
+alias neovide="nohup neovide . > /dev/null 2>&1 & disown"
+alias e="nohup neovide . > /dev/null 2>&1 & disown"
+alias v="nvim ."
+alias vi="nvim"
+alias gitl="lazygit"
+alias py="python"
+
+# perl local::lib
+PATH="$HOME/perl5/bin${PATH:+:${PATH}}"; export PATH;
+PERL5LIB="$HOME/perl5/lib/perl5${PERL5LIB:+:${PERL5LIB}}"; export PERL5LIB;
+PERL_LOCAL_LIB_ROOT="$HOME/perl5${PERL_LOCAL_LIB_ROOT:+:${PERL_LOCAL_LIB_ROOT}}"; export PERL_LOCAL_LIB_ROOT;
+PERL_MB_OPT="--install_base \"$HOME/perl5\""; export PERL_MB_OPT;
+PERL_MM_OPT="INSTALL_BASE=$HOME/perl5"; export PERL_MM_OPT;
+
+# pipx
+export PATH="$PATH:$HOME/.local/bin"
+
+# scaling
+export GDK_SCALE=1
+export NEOVIDE_SCALE_FACTOR=1.0
+export WINIT_X11_SCALE_FACTOR=1
+export MOZ_ENABLE_WAYLAND=1
+
+# bun
+[ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
+
+# machine-specific and private settings (hosts, VPNs, paths); not in the repo
+[ -f "$HOME/.zshrc.local" ] && source "$HOME/.zshrc.local"
