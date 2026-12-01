@@ -45,6 +45,6 @@ Media, volume and brightness keys work too, even on the lock screen. Volume stop
 
 - **Monitors** are handled by [kanshi](../kanshi): plug in a screen and the layout switches by itself.
   `set_primary.sh` puts workspaces 1–4 on the primary screen and 5–8 on the other one.
-- **Idle**: the screen locks after 5 minutes and turns off after 10. It also locks before suspend.
+- **Idle**: the screen locks after 15 minutes and turns off after 20. It also locks before suspend.
 - **Sound**: click the volume in waybar to open `wiremix`, right-click it to mute.
 - **Notifications**: click the bell in waybar to open the notification center, right-click it for Do Not Disturb.
