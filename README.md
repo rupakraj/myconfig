@@ -56,3 +56,8 @@ new packages to `packages.txt`.
 - `clean_xfce.sh` removes XFCE but keeps thunar, mousepad and ristretto
 
 Both only touch what's installed, and pacman asks before removing anything.
+
+`cleanup/clean_history.py` tidies up `~/.zsh_history` (or any history file you
+pass it): it drops commands with secrets in them, trivial ones (`ls`, `cd`, ...),
+`ping`/`traceroute`, and typos. It only shows what it would remove until you
+add `--apply`, and it keeps a backup. Use `-v` to see every command it would remove.
