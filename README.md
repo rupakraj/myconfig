@@ -11,6 +11,7 @@ My dotfiles for an Arch Linux laptop running Sway.
 | `rofi`      | App launcher                             |
 | `alacritty` | Terminal                                 |
 | `tmux`      | Terminal multiplexer                     |
+| `zsh`       | Shell (oh-my-zsh)                        |
 | `nvim`      | Neovim (not active)                      |
 | `emacs`     | Emacs                                    |
 
@@ -23,7 +24,7 @@ cd ~/myconfigs
 ```
 
 That installs everything in `packages.txt`, links each config into `~/.config`
-and sets up the tmux plugins. If a config is already there, it gets moved to
+and sets up the tmux plugins and oh-my-zsh. If a config is already there, it gets moved to
 `*.bak.<date>` first, so nothing is lost.
 
 Already have the packages? `./install.sh links` only does the linking.
@@ -37,6 +38,9 @@ A few things the script can't do for you:
 - Sign in to Google for the calendar, once:
   `XDG_CURRENT_DESKTOP=GNOME gnome-control-center online-accounts`
   (needs `gnome-control-center`, you can remove it afterwards).
+- Put private aliases (hosts, VPNs, local paths) in `~/.zshrc.local`. It is
+  loaded by the zshrc but never committed.
+- Change your shell if needed: `chsh -s /bin/zsh`.
 - Open nvim and emacs once so they download their plugins.
 
 ## Adding a new config

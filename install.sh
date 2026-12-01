@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Set up these dotfiles on a fresh Arch machine.
-#   ./install.sh         install packages, link configs, set up tmux plugins
+#   ./install.sh         install packages, link configs, set up tmux and zsh plugins
 #   ./install.sh links   only link configs
 set -euo pipefail
 
@@ -18,6 +18,7 @@ LINKS=(
     "swaync:$CONFIG/swaync"
     "waybar:$CONFIG/waybar"
     "tmux/tmux.conf:$HOME/.tmux.conf"
+    "zsh/zshrc:$HOME/.zshrc"
 )
 
 install_packages() {
@@ -54,9 +55,20 @@ setup_tmux() {
     "$HOME/.tmux/plugins/tpm/bin/install_plugins" || true
 }
 
+setup_zsh() {
+    echo "==> Setting up oh-my-zsh"
+    if [ ! -d "$HOME/.oh-my-zsh" ]; then
+        git clone --depth 1 https://github.com/ohmyzsh/ohmyzsh "$HOME/.oh-my-zsh"
+    fi
+    local plugin="$HOME/.oh-my-zsh/custom/plugins/zsh-autosuggestions"
+    if [ ! -d "$plugin" ]; then
+        git clone --depth 1 https://github.com/zsh-users/zsh-autosuggestions "$plugin"
+    fi
+}
+
 case "${1:-all}" in
     links) link_configs ;;
-    all)   install_packages; link_configs; setup_tmux ;;
+    all)   install_packages; link_configs; setup_tmux; setup_zsh ;;
     *)     echo "usage: $0 [links]"; exit 1 ;;
 esac
 
