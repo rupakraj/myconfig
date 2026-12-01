@@ -260,10 +260,10 @@ include /etc/sway/config.d/*
     exec kanshi
     exec nm-applet
 
-    # lock after 5 min idle, screen off after 10 min, lock before suspend
+    # lock after 15 min idle, screen off after 20 min, lock before suspend
     exec swayidle -w \
-        timeout 300 'swaylock -f -c 000000' \
-        timeout 600 'swaymsg "output * power off"' resume 'swaymsg "output * power on"' \
+        timeout 900 'swaylock -f -c 000000' \
+        timeout 1200 'swaymsg "output * power off"' resume 'swaymsg "output * power on"' \
         before-sleep 'swaylock -f -c 000000'
 
     # notification daemon (via systemd, so D-Bus activation and sway never start two)
