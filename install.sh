@@ -2,6 +2,7 @@
 # Set up these dotfiles on a fresh Arch machine.
 #   ./install.sh         install packages, link configs, set up tmux and zsh plugins
 #   ./install.sh links   only link configs
+#   ./install.sh tlp     only link TLP battery settings
 set -euo pipefail
 
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -66,10 +67,20 @@ setup_zsh() {
     fi
 }
 
+setup_tlp() {
+    echo "==> Linking TLP drop-ins"
+    for f in "$REPO"/tlp/*.conf; do
+        sudo ln -sf "$f" "/etc/tlp.d/$(basename "$f")"
+        echo "    linked  /etc/tlp.d/$(basename "$f")"
+    done
+    sudo tlp start >/dev/null
+}
+
 case "${1:-all}" in
     links) link_configs ;;
-    all)   install_packages; link_configs; setup_tmux; setup_zsh ;;
-    *)     echo "usage: $0 [links]"; exit 1 ;;
+    tlp)   setup_tlp ;;
+    all)   install_packages; link_configs; setup_tmux; setup_zsh; setup_tlp ;;
+    *)     echo "usage: $0 [links|tlp]"; exit 1 ;;
 esac
 
 echo "==> Done. Log out and pick Sway at login."
