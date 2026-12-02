@@ -65,3 +65,5 @@ export PATH="$BUN_INSTALL/bin:$PATH"
 
 # swap the amuse theme's clock icon in the prompt
 PROMPT=${PROMPT//⌚/%F{242}󰥔%f}
+# dim the time as well (amuse colors it bold red)
+PROMPT=${PROMPT//'%{$fg_bold[red]%}%*'/'%F{242}%*'}
