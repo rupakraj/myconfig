@@ -17,7 +17,7 @@ setopt hist_find_no_dups
 
 # never save these to the history file: trivial commands, throwaway network
 # checks, and anything that looks like it carries a secret
-HISTORY_IGNORE="(ls|ls *|ll|ll *|la|la *|l|cd|cd *|clear|pwd|exit|q|v|history|history *|ping *|sudo ping *|tracepath *|traceroute *|*[Bb]earer *|*API_KEY=*|*TOKEN=*|*PASSWORD=*|*\"token\"*)"
+HISTORY_IGNORE="(ls|ls *|ll|ll *|la|la *|l|clear|pwd|exit|q|v|history|history *|ping *|sudo ping *|tracepath *|traceroute *|*[Bb]earer *|*API_KEY=*|*TOKEN=*|*PASSWORD=*|*\"token\"*)"
 
 plugins=(
 	sudo
