@@ -62,3 +62,6 @@ export PATH="$BUN_INSTALL/bin:$PATH"
 
 # machine-specific and private settings (hosts, VPNs, paths); not in the repo
 [ -f "$HOME/.zshrc.local" ] && source "$HOME/.zshrc.local"
+
+# swap the amuse theme's clock icon in the prompt
+PROMPT=${PROMPT//⌚/%F{242}󰥔%f}
