@@ -34,6 +34,12 @@ window#waybar {
     border-bottom: 2px solid #89b4fa;
 }
 
+/* workspace shown on a monitor that does not have keyboard focus */
+#workspaces button.visible:not(.focused) {
+    color: #89b4fa;
+    border-bottom: 2px solid rgba(137, 180, 250, 0.45);
+}
+
 #workspaces button.urgent {
     background: rgba(243, 139, 168, 0.15);
     color: #f38ba8;
