@@ -53,6 +53,8 @@
 
 ;; reload buffers when their file changes on disk (unsaved buffers are left alone)
 (global-auto-revert-mode 1)
+;; F5 reloads by hand; asks first only if there are unsaved edits
+(global-set-key (kbd "<f5>") #'revert-buffer-quick)
 
 ;; warn before opening something huge
 (setq large-file-warning-threshold (* 1 1024 1024))
