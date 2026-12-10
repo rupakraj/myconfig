@@ -64,6 +64,12 @@
 ;;  :ensure t
 ;;  :hook (org-mode . mixed-pitch-mode))
 
+;; Aligns table columns by pixel width, so they stay straight with scaled fonts
+;; and inline images
+(use-package valign
+  :hook ((org-mode . valign-mode)
+         (markdown-mode . valign-mode)))
+
 ;; Renders LaTeX automatically as the cursor leaves it, and shows the source when you return
 (use-package org-fragtog
    :ensure t
