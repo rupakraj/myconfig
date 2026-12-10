@@ -51,6 +51,9 @@
 (setq auto-save-default nil)
 (setq backup-directory-alist '((".*" . "~/.cache/emacs_backup/")))  ; only used if backups are turned back on
 
+;; reload buffers when their file changes on disk (unsaved buffers are left alone)
+(global-auto-revert-mode 1)
+
 ;; warn before opening something huge
 (setq large-file-warning-threshold (* 1 1024 1024))
 
