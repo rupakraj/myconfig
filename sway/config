@@ -236,6 +236,7 @@ bindsym $mod+r mode "resize"
     #bindsym Print exec grim
     # bindsym --release Print exec flameshot gui
     bindsym Print exec grim -g "$(slurp)" - | swappy -f -
+    bindsym Shift+Print exec ~/.config/sway/flameshot_screen.sh
 
 #
 # Status Bar:

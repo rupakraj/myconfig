@@ -36,6 +36,7 @@ Reload with `Super+Shift+c` after editing.
 | `Super+Ctrl+l`            | Lock screen                          |
 | `Super+Shift+p` / `o`     | Primary display: external / laptop   |
 | `Print`                   | Screenshot a region (edit in swappy) |
+| `Shift+Print`             | Flameshot on the focused monitor     |
 | `Super+Shift+c`           | Reload config                        |
 | `Super+Shift+e`           | Exit sway                            |
 
